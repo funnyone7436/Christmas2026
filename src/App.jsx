@@ -43,65 +43,26 @@ export default function App() {
   }
 
   return (
-    <div style={{ width: '100vw', height: '100vh', backgroundColor: 'black', position: 'relative' }}>
+    <div style={{ width: '100vw', height: '100dvh', minHeight: '100%', backgroundColor: 'black', position: 'relative', touchAction: 'none' }}>
       
       {/* 🎵 Transparent Start Music Overlay */}
       {!isPlaying && (
-        <div style={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          width: '100vw',
-          height: '100vh',
-          backgroundColor: 'transparent',
-          zIndex: 99999,
-          pointerEvents: 'auto',
-          fontFamily: 'sans-serif'
-        }}>
+        <div className="xmas-start-overlay">
           {/* Christmas Title Above Center */}
-          <div style={{
-            position: 'absolute',
-            top: '38%',
-            left: '50%',
-            transform: 'translate(-50%, -50%)',
-            textAlign: 'center',
-            color: 'white'
-          }}>
-            <h1 style={{ 
-              margin: 0,
-              fontSize: '36px', 
-              letterSpacing: '3px',
-              color: '#00ffd5',
-              textShadow: '0 0 20px rgba(0,255,213,0.8)' 
-            }}>
+          <div className="xmas-start-header">
+            <h1 className="xmas-start-title">
               🎄 Christmas 🎄
             </h1>
-            <p style={{ margin: '8px 0 0 0', color: '#ddd', fontSize: '13px', textShadow: '0 2px 6px rgba(0,0,0,0.9)' }}>
-              Click below to start background music and enter the 3D world
+            <p className="xmas-start-subtitle">
+              Tap or click below to start Christmas music and enter the 3D world
             </p>
           </div>
 
-          {/* Small Button Below Center */}
+          {/* Start Button */}
           <button
+            type="button"
+            className="xmas-start-btn"
             onClick={handleStartMusic}
-            style={{
-              position: 'absolute',
-              top: '58%',
-              left: '50%',
-              transform: 'translate(-50%, -50%)',
-              padding: '8px 20px',
-              backgroundColor: '#00ffd5',
-              color: '#000',
-              border: 'none',
-              borderRadius: '20px',
-              fontSize: '13px',
-              fontWeight: 'bold',
-              cursor: 'pointer',
-              boxShadow: '0 4px 15px rgba(0,255,213,0.4)',
-              transition: 'transform 0.2s, background-color 0.2s'
-            }}
-            onMouseOver={(e) => e.target.style.transform = 'translate(-50%, -50%) scale(1.05)'}
-            onMouseOut={(e) => e.target.style.transform = 'translate(-50%, -50%) scale(1)'}
           >
             ▶ Play Music & Start
           </button>

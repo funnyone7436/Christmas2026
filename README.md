@@ -1,16 +1,38 @@
-# React + Vite
+# 🎄 Christmas 2026
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A peaceful, festive 3D winter wonderland built for **Healthy Games for Kids** — featuring ice-skating penguins, a spinning Christmas train, glowing starburst tree topper, circular gifts, and looping holiday music on both desktop and mobile phones.
 
-Currently, two official plugins are available:
+- **Play Online:** https://funnyone7436.github.io/Christmas2026/
+- **More Healthy Games:** https://funnyone7436.github.io/HealthyGameMainpage/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🎮 How to Play
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Start the Experience**
+   - Tap or click **▶ Play Music & Start** to begin the looping Christmas soundtrack and enter the 3D scene.
+2. **Enjoy the 3D Winter Wonderland**
+   - Watch **18 3D penguins** skate and hop across the ice rink while a **Christmas train** circles the snowy backdrop and a glowing **Starburst Topper** shines above the gifts.
+   - The camera automatically glides through **6 scenic orbit presets** (`init` and `playing` stages) with gentle wave motion so kids can relax, watch, and enjoy the music together with family.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔐 Privacy & Kid-Safe Guarantee
+
+- **No Camera or Microphone Needed:** This experience does not request camera or microphone permissions at all.
+- **100% Local in Your Browser:** Everything renders locally using Three.js and WebGL—no personal data is collected, stored, or uploaded.
+- **Ad-Free & Virus-Free:** No ads, no tracking, no accounts, and no in-app purchases.
+- **Open Source:** Families and creators can inspect the full source code on GitHub.
+
+---
+
+## 💻 Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+- Opens on `http://localhost:42703/Christmas2026/` (with LAN/Wi-Fi access enabled for phone testing).
+- Build for production: `npm run build`
+- Deploy to GitHub Pages: `npm run deploy`
